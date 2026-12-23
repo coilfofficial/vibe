@@ -1,0 +1,14 @@
+{
+  "name": "vibe-default",
+  "background": "#0d0d10",
+  "foreground": "#f0f0f4",
+  "comment_fg": "#c0c0c0",
+  "comment_bg": "#18181d",
+  "gutter_fg": "#7a7a85",
+  "header_bg": "#1c1c20",
+  "header_fg": "#ff0045",
+  "tree_dir": "#ff0045",
+  "tree_file": "#e4e4ec",
+  "help_title": "#ff0045",
+  "help_cmd": "#f5c242"
+}

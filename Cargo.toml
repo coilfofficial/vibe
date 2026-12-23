@@ -1,0 +1,12 @@
+[package]
+name = "vibe"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+crossterm = "0.28"
+arboard = "3.4"
+syntect = "5.2"
+
+[build-dependencies]
+cc = "1.1"

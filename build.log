@@ -1,0 +1,182 @@
+    Updating crates.io index
+     Locking 122 packages to highest compatible versions
+      Adding crossterm v0.28.1 (available: v0.29.0)
+   Compiling cfg-if v1.0.5
+   Compiling windows-link v0.2.1
+   Compiling find-msvc-tools v0.1.18
+   Compiling proc-macro2 v1.0.107
+   Compiling simd-adler32 v0.3.10
+   Compiling shlex v2.0.1
+   Compiling serde_core v1.0.230
+   Compiling crc32fast v1.5.6
+   Compiling adler2 v2.0.1
+   Compiling unicode-ident v1.0.27
+   Compiling quote v1.0.47
+   Compiling autocfg v1.5.2
+   Compiling bitflags v2.13.2
+   Compiling serde v1.0.230
+   Compiling pkg-config v0.3.34
+   Compiling zmij v1.0.23
+   Compiling windows-sys v0.61.2
+   Compiling parking_lot_core v0.9.12
+   Compiling libc v0.2.192
+   Compiling winapi v0.3.9
+   Compiling memchr v2.8.4
+   Compiling cc v1.15.0
+   Compiling miniz_oxide v0.9.1
+   Compiling miniz_oxide v0.8.9
+   Compiling num-traits v0.2.19
+   Compiling fdeflate v0.3.7
+   Compiling num-conv v0.2.2
+   Compiling pxfm v0.2.2
+   Compiling smallvec v1.16.7
+   Compiling powerfmt v0.2.1
+   Compiling thiserror v2.0.22
+   Compiling time-core v0.1.9
+   Compiling deranged v0.5.9
+   Compiling scopeguard v1.2.0
+   Compiling serde_json v1.0.157
+   Compiling flate2 v1.1.11
+   Compiling hashbrown v0.17.2
+   Compiling equivalent v1.0.3
+   Compiling quick-xml v0.42.0
+   Compiling syn v3.0.10
+   Compiling lock_api v0.4.14
+   Compiling png v0.18.1
+   Compiling indexmap v2.15.0
+   Compiling base64 v0.23.1
+   Compiling linked-hash-map v0.5.6
+   Compiling byteorder-lite v0.1.0
+   Compiling time v0.3.55
+   Compiling winapi-util v0.1.11
+   Compiling error-code v3.4.0
+   Compiling bytemuck v1.25.2
+   Compiling once_cell v1.21.4
+   Compiling itoa v1.0.19
+   Compiling same-file v1.0.6
+   Compiling onig_sys v69.9.3
+   Compiling moxcms v0.8.2
+   Compiling walkdir v2.5.1
+   Compiling vibe v0.1.0 (C:\Users\Mehmet\Downloads\vibe-1b1v\vibe)
+   Compiling clipboard-win v5.5.0
+   Compiling yaml-rust v0.4.5
+   Compiling parking_lot v0.12.5
+   Compiling fnv v1.0.7
+   Compiling regex-syntax v0.8.12
+   Compiling log v0.4.35
+   Compiling crossterm_winapi v0.9.1
+   Compiling thiserror-impl v2.0.22
+   Compiling serde_derive v1.0.230
+   Compiling bincode v1.3.3
+   Compiling crossterm v0.28.1
+   Compiling plist v1.11.0
+   Compiling image v0.25.10
+   Compiling arboard v3.7.0
+   Compiling onig v6.5.3
+   Compiling syntect v5.3.0
+error: prefix `f0f0f4` is unknown
+   --> src\main.rs:517:19
+    |
+517 |   "foreground": "#f0f0f4",
+    |                   ^^^^^^ unknown prefix
+    |
+    = note: prefixed identifiers and literals are reserved since Rust 2021
+help: consider inserting whitespace here
+    |
+517 |   "foreground": "#f0f0f4 ",
+    |                         +
+
+error: prefix `c0c0c0` is unknown
+   --> src\main.rs:518:19
+    |
+518 |   "comment_fg": "#c0c0c0",
+    |                   ^^^^^^ unknown prefix
+    |
+    = note: prefixed identifiers and literals are reserved since Rust 2021
+help: consider inserting whitespace here
+    |
+518 |   "comment_fg": "#c0c0c0 ",
+    |                         +
+
+error: prefix `ff0045` is unknown
+   --> src\main.rs:522:18
+    |
+522 |   "header_fg": "#ff0045",
+    |                  ^^^^^^ unknown prefix
+    |
+    = note: prefixed identifiers and literals are reserved since Rust 2021
+help: consider inserting whitespace here
+    |
+522 |   "header_fg": "#ff0045 ",
+    |                        +
+
+error: prefix `ff0045` is unknown
+   --> src\main.rs:523:17
+    |
+523 |   "tree_dir": "#ff0045",
+    |                 ^^^^^^ unknown prefix
+    |
+    = note: prefixed identifiers and literals are reserved since Rust 2021
+help: consider inserting whitespace here
+    |
+523 |   "tree_dir": "#ff0045 ",
+    |                       +
+
+error: prefix `e4e4ec` is unknown
+   --> src\main.rs:524:18
+    |
+524 |   "tree_file": "#e4e4ec",
+    |                  ^^^^^^ unknown prefix
+    |
+    = note: prefixed identifiers and literals are reserved since Rust 2021
+help: consider inserting whitespace here
+    |
+524 |   "tree_file": "#e4e4ec ",
+    |                        +
+
+error: prefix `ff0045` is unknown
+   --> src\main.rs:525:19
+    |
+525 |   "help_title": "#ff0045",
+    |                   ^^^^^^ unknown prefix
+    |
+    = note: prefixed identifiers and literals are reserved since Rust 2021
+help: consider inserting whitespace here
+    |
+525 |   "help_title": "#ff0045 ",
+    |                         +
+
+error: prefix `f5c242` is unknown
+   --> src\main.rs:526:17
+    |
+526 |   "help_cmd": "#f5c242"
+    |                 ^^^^^^ unknown prefix
+    |
+    = note: prefixed identifiers and literals are reserved since Rust 2021
+help: consider inserting whitespace here
+    |
+526 |   "help_cmd": "#f5c242 "
+    |                       +
+
+error: expected `;`, found `0d0d10`
+   --> src\main.rs:516:19
+    |
+516 |   "background": "#0d0d10",
+    |                   ^-----
+    |                   |
+    |                   unexpected token
+    |                   help: add `;` here
+
+error: expected one of `.`, `;`, `?`, `}`, or an operator, found `",
+         "foreground`
+   --> src\main.rs:516:25
+    |
+516 |     "background": "#0d0d10",
+    |                           ^
+    |                           |
+    |  _________________________expected one of `.`, `;`, `?`, `}`, or an operator
+    | |
+517 | |   "foreground": "#f0f0f4",
+    | |_____________^ unexpected token
+
+error: could not compile `vibe` (bin "vibe") due to 9 previous errors

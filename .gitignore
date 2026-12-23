@@ -1,0 +1,8 @@
+﻿target/
+**/*.exe
+**/*.dll
+**/*.o
+**/*.obj
+.vibe_tmp_bin*
+.vibe_dbg*
+.DS_Store
