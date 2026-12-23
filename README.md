@@ -1,5 +1,5 @@
 # VIBE (v1b1v)
-## This program is vibe-coded.
+> Note: This project is vibe-coded.
 
 Cross-platform terminal code editor and CLI utility built with a multi-language architecture (Rust, C, Python, and Java) for the **COIL Foundation**.
 
